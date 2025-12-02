@@ -6,6 +6,7 @@ import game_framework
 
 import game_world
 import common
+from ball import Ball
 
 from boy import Boy
 from court import Court
@@ -30,6 +31,9 @@ def init():
     common.boy = Boy()
     game_world.add_object(common.boy, 1)
 
+    balls = [Ball() for _ in range(100)]
+    for ball in balls:
+        game_world.add_object(ball, 1)
 
 def finish():
     game_world.clear()
