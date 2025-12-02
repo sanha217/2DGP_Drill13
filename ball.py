@@ -1,3 +1,5 @@
+# 2024184023 이산하
+
 from pico2d import *
 import game_world
 import game_framework
