@@ -24,3 +24,8 @@ class Ball:
 
     def get_bb(self):
         return self.x - 10, self.y - 10, self.x + 10, self.y + 10
+
+    def handle_collision(self, group, other):
+        match group:
+            case 'boy:ball':
+                game_world.remove_object(self)
