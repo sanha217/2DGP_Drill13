@@ -14,8 +14,10 @@ class Ball:
         self.y = y if y else random.randint(100, common.court.h - 100)
 
     def draw(self):
-        self.image.draw(self.x, self.y)
-        draw_rectangle(*self.get_bb())
+        sx = self.x - common.court.window_left
+        sy = self.y - common.court.window_bottom
+
+        self.image.draw(sx, sy)
 
     def update(self):
         pass
